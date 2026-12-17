@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "dimensions": 20,
+  "hvg": 2000,
+  "epochs": 30,
+  "probe_c": 1,
+  "min_counts": 500,
+  "min_genes": 200,
+  "min_cells": 20,
+  "methods": [
+    "PCA",
+    "AE",
+    "scVI",
+    "Genes"
+  ],
+  "folds": [
+    0,
+    1
+  ],
+  "python": "3.11.11",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "scanpy": "1.11.5",
+    "anndata": "0.12.11",
+    "torch": "2.2.2",
+    "scvi-tools": "1.4.2",
+    "lightning": "2.6.6",
+    "matplotlib": "3.10.8",
+    "umap-learn": "0.5.12",
+    "igraph": "1.0.0"
+  },
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "data_sha256": "0adabca03632ac9421a769fc9eaa4178447d4d572f4c2c54e4fde93a81acde67",
+  "geo_sha256": {
+    "GSM4150377_sciPlex2_pData.txt.gz": "47d6d2a72c907e11b4ebb30ceadf8fd3e7b8fa6ab2a6206550c3b877cefa267f",
+    "GSM4150377_sciPlex2_hashSampleSheet.txt.gz": "1a3a925cbd59e256f19c286d9a0f7dff42289900951b72f754f022a64adc355f"
+  },
+  "fitting_source_sha256": "6cd9a0876c7263a322bec96b918257d9241cf9ae147bc54a3dfa801312afbcc9"
+}
